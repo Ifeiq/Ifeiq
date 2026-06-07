@@ -1,12 +1,4 @@
-<div align="center">
 
-# Olá, eu sou o Maurício! 👋
-
-**Front End Developer** · São Paulo, Brasil 🇧🇷
-
-</div>
-
----
 
 ## 👨‍💻 Sobre mim
 
