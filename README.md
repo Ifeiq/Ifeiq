@@ -16,8 +16,7 @@ Trabalho com React, Astro e Tailwind no front, consumo APIs REST e tenho noção
 
 - 🎯 Foco em **front end** e **UI**
 - 📚 Aprendendo **Next.js**
-- 💼 Aberto a oportunidades
-
+  
 ---
 
 ## 🛠️ Tecnologias
