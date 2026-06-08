@@ -7,7 +7,6 @@ Desenvolvedor front end júnior focado em criar interfaces modernas e experiênc
 Trabalho com React, Astro e Tailwind no front, consumo APIs REST e tenho noção de back end com Node.js.
 
 - 🎯 Foco em **front end** e **UI**
-- 📚 Aprendendo **Next.js**
   
 ---
 
